@@ -113,5 +113,5 @@ Blinkit-Data-Analysis/
 
 ## 📄 License & Attribution
 
-- **Repository:** [https://github.com/mahimayadav04/Blinkit-Data-Analysis](https://github.com/mahimayadav04/Blinkit-Data-Analysis)
+- **Repository:** [https://github.com/mahimayadav04/Blinkit-Data-Analysis](https://github.com/nidhijangde09/Blinkit-Data-Analysis)
 - Dataset created/processed for Quick-Commerce Data Analysis educational & portfolio purposes.
