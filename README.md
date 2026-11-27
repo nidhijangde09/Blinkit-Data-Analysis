@@ -95,16 +95,16 @@ Blinkit-Data-Analysis/
 - **Data Visualization & Dashboarding:** Power BI Desktop
 - **Data Modeling & DAX:** Custom calculated measures, columns, and date dimension tables
 - **Data Source / ETL:** CSV files, Power Query transformations
-- **Repository:** GitHub ([mahimayadav04/Blinkit-Data-Analysis](https://github.com/mahimayadav04/Blinkit-Data-Analysis))
+- **Repository:** GitHub (https://github.com/nidhijangde09/Blinkit-Data-Analysis)
 
 ---
 
 ## 🚀 How to Open & Explore
 
 1. Clone or download this repository:
-   ```bash
-   git clone https://github.com/mahimayadav04/Blinkit-Data-Analysis.git
-   ```
+  
+  https://github.com/nidhijangde09/Blinkit-Data-Analysis.git
+  
 2. Open **Power BI Desktop**.
 3. Open the file [`Blinkit Report.pbix`](Blinkit%20Report.pbix).
 4. If prompted to refresh data paths, point the data sources to the local CSV directory.
@@ -113,5 +113,5 @@ Blinkit-Data-Analysis/
 
 ## 📄 License & Attribution
 
-- **Repository:** [https://github.com/mahimayadav04/Blinkit-Data-Analysis](https://github.com/nidhijangde09/Blinkit-Data-Analysis)
+- **Repository:(https://github.com/nidhijangde09/Blinkit-Data-Analysis)
 - Dataset created/processed for Quick-Commerce Data Analysis educational & portfolio purposes.
